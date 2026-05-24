@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kryton - Advanced Utility Client</title>
+    <style>
+        :root {
+            --bg-color: #0b0c10;
+            --secondary-bg: #1f2833;
+            --text-color: #c5c6c7;
+            --neon-cyan: #66fcf1;
+            --neon-blue: #45f3ff;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background-color: rgba(31, 40, 51, 0.8);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 80%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--neon-cyan);
+            letter-spacing: 2px;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            background: radial-gradient(circle, rgba(31,40,51,0.3) 0%, rgba(11,12,16,1) 100%);
+        }
+
+        .hero h1 {
+            font-size: 64px;
+            margin-bottom: 10px;
+            color: #fff;
+            text-shadow: 0 0 10px var(--neon-cyan);
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+
+        .btn-container {
+            display: flex;
+            gap: 20px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-download {
+            background-color: var(--neon-cyan);
+            color: var(--bg-color);
+            box-shadow: 0 0 15px rgba(102, 252, 241, 0.4);
+        }
+
+        .btn-download:hover {
+            background-color: #fff;
+            box-shadow: 0 0 25px var(--neon-cyan);
+            transform: translateY(-3px);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 100px 10%;
+            background-color: #12141c;
+        }
+
+        .features h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #fff;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background-color: var(--secondary-bg);
+            padding: 30px;
+            border-radius: 8px;
+            border: 1px solid rgba(102, 252, 241, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: var(--neon-cyan);
+        }
+
+        .card h3 {
+            color: var(--neon-cyan);
+            margin-top: 0;
+            font-size: 22px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background-color: var(--bg-color);
+            border-top: 1px solid rgba(255,255,255,0.05);
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">KRYTON</div>
+    </header>
+
+    <section class="hero">
+        <h1>KRYTON CLIENT</h1>
+        <p>An advanced, feature-rich utility client designed for ultimate sandbox control, automation, and world exploration.</p>
+        <div class="btn-container">
+            <a href="https://github.com/THAY_USER_CUA_ONG/THAY_REPO_CUA_ONG/releases" class="btn btn-download">Download Now</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <h2>Core Modules</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>🤖 Advanced Automation</h3>
+                <p>Automate repetitive tasks, movement patterns, and custom actions with highly optimized smart macros.</p>
+            </div>
+            <div class="card">
+                <h3>👁️ Enhanced Rendering</h3>
+                <p>Modify world rendering settings on the fly. Includes clear vision, fullbright, and custom visual tweaks.</p>
+            </div>
+            <div class="card">
+                <h3>🛠️ Modern ClickGUI</h3>
+                <p>An intuitive, smooth, and clean HUD interface to fully manage all modules instantly in-game.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Kryton Client. Developed by Phi. This client is for educational and sandbox testing purposes only.</p>
+    </footer>
+
+</body>
+</html>
